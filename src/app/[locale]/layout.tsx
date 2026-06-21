@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Cairo } from "next/font/google";
+import { Geist, Geist_Mono, Cairo, Lora } from "next/font/google";
 import "../globals.css";
 import { locales, dir, isLocale, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
@@ -24,6 +24,12 @@ const geistMono = Geist_Mono({
 const cairo = Cairo({
   variable: "--font-cairo",
   subsets: ["arabic", "latin"],
+});
+
+const lora = Lora({
+  variable: "--font-lora",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
 });
 
 export function generateStaticParams() {
@@ -74,7 +80,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={dir(locale)}>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${cairo.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${cairo.variable} ${lora.variable} antialiased`}
       >
         <Analytics />
         <LocaleProvider locale={locale} dict={dict}>

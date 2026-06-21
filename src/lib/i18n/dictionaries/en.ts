@@ -86,6 +86,10 @@ const en = {
       title: "Accreditations & Certifications",
       subtitle: "Recognised and authorised by leading international bodies.",
     },
+    blogPreview: {
+      title: "Latest Insights",
+      subtitle: "Guides, tips and updates from our education advisors.",
+    },
     successStories: {
       title: "Student Success Stories",
       subtitle: "Real students. Real universities. Real results.",

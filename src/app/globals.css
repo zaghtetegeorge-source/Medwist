@@ -26,6 +26,7 @@
   --color-cambridge-accent: #00a19a;
 
   --font-arabic: var(--font-cairo);
+  --font-display: var(--font-lora);
 }
 
 @theme inline {
@@ -53,6 +54,7 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-arabic: var(--font-cairo);
+  --font-serif: var(--font-display);
 }
 
 html {
@@ -78,6 +80,23 @@ body {
 
 [dir="rtl"] .rtl-flip {
   transform: scaleX(-1);
+}
+
+[dir="rtl"] .font-serif {
+  font-family: var(--font-arabic), var(--font-geist-sans), sans-serif;
+}
+
+.carousel-track {
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-card {
+  scroll-snap-align: start;
 }
 
 @keyframes fade-in-up {

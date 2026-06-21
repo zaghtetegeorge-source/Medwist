@@ -52,7 +52,7 @@ export function SectionHeading({
       )}
       <h2
         className={clsx(
-          "text-3xl font-bold tracking-tight sm:text-4xl",
+          "font-serif text-3xl font-bold tracking-tight sm:text-4xl",
           light ? "text-white" : "text-brand-950",
         )}
       >

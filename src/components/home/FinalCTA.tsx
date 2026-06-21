@@ -12,7 +12,7 @@ export function FinalCTA() {
   return (
     <section className="bg-gradient-to-br from-brand-700 to-brand-950 py-16 sm:py-20">
       <Container className="text-center">
-        <h2 className="text-3xl font-bold text-white sm:text-4xl">
+        <h2 className="font-serif text-3xl font-bold text-white sm:text-4xl">
           {dict.home.finalCta.title}
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-brand-100">
