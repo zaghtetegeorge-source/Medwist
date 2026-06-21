@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #0b2436;
+
+  /* Midwest brand blue scale (derived from the Midwest logo) */
+  --color-brand-50: #eef8fc;
+  --color-brand-100: #d7eef8;
+  --color-brand-200: #b3def0;
+  --color-brand-300: #80c8e4;
+  --color-brand-400: #49abd0;
+  --color-brand-500: #2391bb;
+  --color-brand-600: #16739a;
+  --color-brand-700: #145d7e;
+  --color-brand-800: #154d68;
+  --color-brand-900: #143f56;
+  --color-brand-950: #0b2436;
+
+  /* Cambridge section accent palette — placeholder until official Cambridge
+     brand assets are supplied; used only on Cambridge-related pages. */
+  --color-cambridge-900: #00214f;
+  --color-cambridge-700: #003a78;
+  --color-cambridge-500: #0a5ca3;
+  --color-cambridge-100: #e7f0fa;
+  --color-cambridge-accent: #00a19a;
+
+  --font-arabic: var(--font-cairo);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-brand-50: var(--color-brand-50);
+  --color-brand-100: var(--color-brand-100);
+  --color-brand-200: var(--color-brand-200);
+  --color-brand-300: var(--color-brand-300);
+  --color-brand-400: var(--color-brand-400);
+  --color-brand-500: var(--color-brand-500);
+  --color-brand-600: var(--color-brand-600);
+  --color-brand-700: var(--color-brand-700);
+  --color-brand-800: var(--color-brand-800);
+  --color-brand-900: var(--color-brand-900);
+  --color-brand-950: var(--color-brand-950);
+
+  --color-cambridge-900: var(--color-cambridge-900);
+  --color-cambridge-700: var(--color-cambridge-700);
+  --color-cambridge-500: var(--color-cambridge-500);
+  --color-cambridge-100: var(--color-cambridge-100);
+  --color-cambridge-accent: var(--color-cambridge-accent);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-arabic: var(--font-cairo);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-arabic), var(--font-geist-sans), sans-serif;
+}
+
+::selection {
+  background: var(--color-brand-200);
+}
+
+.rtl-flip {
+  transform: scaleX(1);
+}
+
+[dir="rtl"] .rtl-flip {
+  transform: scaleX(-1);
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out both;
+}
